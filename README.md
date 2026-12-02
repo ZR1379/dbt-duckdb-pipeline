@@ -115,3 +115,21 @@ uv run dbt docs serve
 ```
 
 ---
+
+## 📁 Project layout
+
+```text
+.
+├── .github/workflows/dbt_build.yml   # public CI: build, test, publish
+├── ci/profiles.yml                   # prod DuckDB target for Actions
+├── data/                             # raw + warehouses (gitignored; CI regenerates)
+├── docs/                             # dbt docs site (GitHub Pages)
+├── analytics/
+│   ├── dbt_project.yml
+│   └── models/                       # sources, staging, marts, schema.yml
+└── scripts/download_data.py          # fetch raw parquet before build
+```
+
+---
+
+*Reference build for Project #1 of the [dbt for Data Analytics & Engineering course](https://www.lukebarousse.com) (lessons 1.01–2.02) — students build this repo themselves and compare against this version. Dataset: real job postings scraped daily.*
