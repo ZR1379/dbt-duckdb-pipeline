@@ -1,7 +1,7 @@
 # Automated Job Postings Pipeline (v1) - dbt + DuckDB
 
-[![dbt build & publish](https://github.com/lukebarousse/dbt_Analytics_Engineering_Course/actions/workflows/dbt_build.yml/badge.svg)](https://github.com/lukebarousse/dbt_Analytics_Engineering_Course/actions/workflows/dbt_build.yml)
-[![dbt Docs](https://img.shields.io/badge/dbt_docs-live-blue)](https://lukebarousse.github.io/dbt_Analytics_Engineering_Course/project1/)
+[![dbt build & publish](https://github.com/ZR1379/dbt-duckdb-pipeline/actions/workflows/dbt_build.yml/badge.svg)](https://github.com/ZR1379/dbt-duckdb-pipeline/actions/workflows/dbt_build.yml)
+[![dbt Docs](https://img.shields.io/badge/dbt_docs-live-blue)](https://zr1379.github.io/dbt-duckdb-pipeline/)
 
 ![dbt pipeline diagram](img/dbt_pipeline.png)
 
@@ -11,7 +11,7 @@ A public dbt + DuckDB pipeline over ~692k real job postings, rebuilt and republi
 - Publishes the docs site and the finished warehouse — open to anyone, no credentials
 - Runs itself on GitHub Actions: every push and every Monday
 
-> **v1 of this pipeline** — everything free and local-friendly: DuckDB as the warehouse, GitHub Actions as the scheduler. [v2](../project_2/) rebuilds it production-grade on Databricks.
+> **v1 of this pipeline** — everything free and local-friendly: DuckDB as the warehouse, GitHub Actions as the scheduler. [v2](https://github.com/ZR1379/dbt-databricks-pipeline) rebuilds it production-grade on Databricks.
 
 | What I Built | How I Implemented | Where to Look |
 | --- | --- | --- |
